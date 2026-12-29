@@ -38,5 +38,9 @@
   "packageManager": "npm@10.9.2",
   "engines": {
     "node": "24.x"
+  },
+  "overrides": {
+    "motion-dom": "12.7.5",
+    "motion-utils": "12.7.5"
   }
 }
